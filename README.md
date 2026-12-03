@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Guillermo Lira. Software engineer." src="assets/hero-light.svg" width="100%">
+  <img alt="Guillermo Lira. Software engineer. Datasheet with stack: Swift, SwiftUI, SwiftData, Core ML, MLX, Vision, Rust, Python, TypeScript, LangGraph, Next.js, Postgres." src="assets/hero-light.svg" width="100%">
 </picture>
 
 <br>
@@ -14,7 +14,7 @@ Two of those platforms were bought by the businesses they were built for and run
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/practice-dark.svg">
-  <img alt="Apps, platforms, applied AI, data." src="assets/practice-light.svg" width="100%">
+  <img alt="Functional blocks: Apps (KafeCam, App Store), Platforms (MrKlyn), Applied AI (foreman, lsm-practica), Data (retrieval-lab)." src="assets/practice-light.svg" width="100%">
 </picture>
 
 <br>
@@ -22,7 +22,7 @@ Two of those platforms were bought by the businesses they were built for and run
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/record-dark.svg">
-  <img alt="Record: Hack Swift Tec 2026, Enactus Changemakers 2026, More than a Hack 2027, Apple Developer Academy, Tec de Monterrey." src="assets/record-light.svg" width="100%">
+  <img alt="Log: More than a Hack 2027 in progress, Tec de Monterrey 2027, Apple Developer Academy 2026, Enactus Changemakers 2026 winner, Hack Swift Tec 2026 first place." src="assets/record-light.svg" width="100%">
 </picture>
 
 <br>
