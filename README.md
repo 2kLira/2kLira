@@ -28,9 +28,27 @@ Two of those platforms were bought by the businesses they were built for and run
 <br>
 <br>
 
-Swift, SwiftUI, SwiftData, Core ML, Foundation Models, MLX.<br>
-Next.js, React, Node, Postgres, Supabase. Python for the data.
+<sub>&nbsp;&nbsp;SELECTED WORK</sub>
+
+<p>
+<a href="https://github.com/2kLira/raftkv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-raftkv-dark.svg"><img alt="raftkv" src="assets/card-raftkv-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/2kLira/foreman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foreman-dark.svg"><img alt="foreman" src="assets/card-foreman-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/2kLira/retrieval-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-retrieval-lab-dark.svg"><img alt="retrieval-lab" src="assets/card-retrieval-lab-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/2kLira/ferry"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ferry-dark.svg"><img alt="ferry" src="assets/card-ferry-light.svg" width="49%"></picture></a>
+</p>
+
+<p>
+<a href="https://github.com/2kLira/KafeCam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kafecam-dark.svg"><img alt="KafeCam" src="assets/card-kafecam-light.svg" width="49%"></picture></a>&nbsp;<a href="https://github.com/2kLira/lsm-practica"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lsm-practica-dark.svg"><img alt="lsm-practica" src="assets/card-lsm-practica-light.svg" width="49%"></picture></a>
+</p>
 
 <br>
 
-<p align="right"><sub>Monterrey, Oaxaca, Naples.</sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack: Swift, Python, Rust, TypeScript." src="assets/stack-light.svg" width="100%">
+</picture>
+
+<br>
+
+<p align="right"><sub>Monterrey, Oaxaca, Naples.&nbsp;&nbsp;<a href="mailto:memolirasanchez@gmail.com">memolirasanchez@gmail.com</a></sub></p>
