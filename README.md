@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/film-dark.svg">
-  <img alt="Guillermo Lira, software engineer. Monterrey, Oaxaca, Naples. I sit with the owner, watch how the work really happens, and then build whatever fixes it. Winner, Hack Swift Tec 2026. Winner, Enactus Changemakers national 2026. Official selection, Apple Developer Academy Naples 2026. In competition, More than a Hack 2027. Selected work: raftkv, foreman, retrieval-lab, ferry, KafeCam, lsm-practica." src="assets/film-light.svg" width="100%">
+  <img alt="Guillermo Lira, software engineer: ai, data, apps, platforms. Languages across 37 public repos: Swift 32%, TypeScript 20%, JavaScript 16%, Python 14%, CSS 6%, Rust 6%, HTML, SQL, Shell. Areas: applied AI, agents and RAG, data science, business optimization, Apple platforms, web platforms, distributed systems. Selected work: raftkv, foreman, retrieval-lab, ferry, KafeCam, lsm-practica." src="assets/film-light.svg" width="100%">
 </picture>
 
 <p align="center"><sub>
